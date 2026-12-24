@@ -1,0 +1,16 @@
+test_duplicate_rejected (test_apf.Benchmark.test_duplicate_rejected) ... ok
+test_grouped_rows (test_apf.Benchmark.test_grouped_rows) ... ok
+test_no_group_leakage (test_apf.Benchmark.test_no_group_leakage) ... ok
+test_pairs (test_apf.Benchmark.test_pairs) ... ok
+test_saved_groups (test_apf.Benchmark.test_saved_groups) ... ok
+test_60_hz (test_apf.Harmonics.test_60_hz) ... ok
+test_known_5_percent (test_apf.Harmonics.test_known_5_percent) ... ok
+test_noncoherent_rejected (test_apf.Harmonics.test_noncoherent_rejected) ... ok
+test_nyquist_rejected (test_apf.Harmonics.test_nyquist_rejected) ... ok
+test_pure_fundamental (test_apf.Harmonics.test_pure_fundamental) ... ok
+test_zero_and_nonfinite (test_apf.Harmonics.test_zero_and_nonfinite) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.226s
+
+OK

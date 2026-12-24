@@ -1,0 +1,92 @@
+{
+  "evidence": "Recorded simulations, grouped offline evaluation; not physical validation",
+  "inputs_sha256": {
+    "verify_results.csv": "d32f59f8346185bbfab2b115dff8b95cf76fe3e0b0e228fd6bada4de217c2a69",
+    "lut_results.csv": "2d840b0b3de030e7c66b5c4521c0e1420f0378028cf46f912cd3970b0168ea2e",
+    "sweep_results2.csv": "aa3afcc50cf860a8c243e099f2210c9a41e3b928033fb3d13098eb1805917fc6"
+  },
+  "verification": {
+    "RL_all": {
+      "n": 15,
+      "mean": 2.80868172246965,
+      "median": 2.04962017329993,
+      "worst": 7.07598308471173,
+      "above_5": 2,
+      "at_or_above_5": 2
+    },
+    "RL_holdout": {
+      "n": 2,
+      "mean": 3.0506267391403847,
+      "median": 3.0506267391403847,
+      "worst": 4.36825900952133,
+      "above_5": 0,
+      "at_or_above_5": 0
+    },
+    "fixed_highKp": {
+      "n": 15,
+      "mean": 2.8574763994908,
+      "median": 2.1723144359792,
+      "worst": 7.13669252619,
+      "above_5": 3,
+      "at_or_above_5": 3
+    }
+  },
+  "lut": {
+    "n": 15,
+    "mean": 2.807470069836905,
+    "median": 2.05792732139083,
+    "worst": 7.10112463256863,
+    "above_5": 2,
+    "at_or_above_5": 2
+  },
+  "pairing": {
+    "n": 15,
+    "rl_lower": 10,
+    "rl_not_lower": 5,
+    "mean_delta": -0.04879467702115039,
+    "worst_lut_deviation": 0.08020969454145987
+  },
+  "surrogate_error": {
+    "RL_all": {
+      "mae": 0.1396956583121208,
+      "rmse": 0.20583027765096157,
+      "bias": -0.013481722469649841
+    },
+    "RL_holdout": {
+      "mae": 0.5351322703809448,
+      "rmse": 0.5881873949400668,
+      "bias": -0.24412673914038485
+    },
+    "fixed_highKp": {
+      "mae": 0.12661975140162599,
+      "rmse": 0.16136465971807618,
+      "bias": 0.006523600509199764
+    }
+  },
+  "dc_error_abs_max": {
+    "RL_all": 4.672876339761046,
+    "RL_holdout": 0.9622145418610444,
+    "fixed_highKp": 4.066041463504007
+  },
+  "sweep_grouped_cv": {
+    "folds": 9,
+    "n": 189,
+    "errors": {
+      "global_mean": {
+        "mae": 1.7301799937815119,
+        "rmse": 2.1113724112415273,
+        "bias": -4.4643888820905763e-17
+      },
+      "condition_knn": {
+        "mae": 1.1270120565747561,
+        "rmse": 1.7666200754908803,
+        "bias": -0.8036696820705572
+      },
+      "gain_knn": {
+        "mae": 1.0345077453185567,
+        "rmse": 1.4331342265757823,
+        "bias": -0.17768028530381608
+      }
+    }
+  }
+}
