@@ -1,0 +1,23 @@
+{
+  "evidence": "Archived deterministic simulations; logged-action contextual policy replay, not online RL.",
+  "conditions": 9,
+  "training_protocol": "Whole condition held out; fixed k=5, no test outcome at selection",
+  "mean_scores": {
+    "learned_observed_score": 1.8382554019638992,
+    "fixed_observed_score": 13.454565880846369,
+    "oracle_observed_score": 1.6752767702406917,
+    "uniform_candidate_expected_score": 4.708920544175022
+  },
+  "mean_THD_pct": {
+    "learned_THD": 1.576162730655661,
+    "fixed_THD": 5.567738585531253
+  },
+  "observed_score_below_fixed": 9,
+  "mean_regret_to_logged_oracle": 0.1629786317232076,
+  "DC_screen_fails": {
+    "learned_DC_screen_fail": 0,
+    "fixed_DC_screen_fail": 6,
+    "oracle_DC_screen_fail": 0
+  },
+  "limitations": "No unseen continuous-action outcome, no causal claim, no safety/stability guarantees; exploratory cost."
+}

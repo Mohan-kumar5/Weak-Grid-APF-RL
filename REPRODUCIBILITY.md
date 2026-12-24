@@ -26,3 +26,8 @@ apf_metrics.harmonic_thd projects uniformly sampled, integer-cycle data onto har
 ## Limits
 Original scripts use first signal channel, 20 kHz interpolation, two cycles from 0.20 s, harmonics 2–50, and 800 V reference for the DC link. A variable-step waveform may have interpolation errors; require verified anti-aliasing and steady-state sampling. Do not infer grid code compliance from 5% alone.
 
+
+## December 24 industry research expansion
+
+Fresh model reruns are documented in FRESH_SIMULATIONS.md. The standalone Python tools now include a configurable analytic harmonic-network model, grouped gain-action replay, static model audit and independent evidence validator. Run `python -B -m unittest discover -v`, `python -B validate_publication.py` and `python -B validate_sim_results.py` for the complete portable suite. The original 32 direct runs and 15 LUT runs were freshly reproduced; 15 gate-off and 24 new prospective cases also ran successfully. Use new separate folders for each MATLAB reproduction. No physical validation or new end-to-end RL training is implied.
+

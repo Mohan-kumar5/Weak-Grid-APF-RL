@@ -1,0 +1,7 @@
+Solver: VariableStepAuto
+SolverType: Variable-step
+FixedStep: auto
+MaxStep: auto
+StartTime: 0.0
+StopTime: 0.25
+ReturnWorkspaceOutputs: on

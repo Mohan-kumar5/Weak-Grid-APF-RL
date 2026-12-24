@@ -1,0 +1,45 @@
+{
+  "evidence": "Synthetic balanced linear harmonic phasor screening only; no EMT, RL, hardware or compliance",
+  "scenario_count": 960,
+  "scope": {
+    "frequency": [
+      50,
+      60
+    ],
+    "scr": [
+      1.5,
+      2,
+      3,
+      4,
+      6,
+      10
+    ],
+    "xr": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "severity": [
+      0.5,
+      1,
+      1.5,
+      1.75,
+      2
+    ],
+    "budget": [
+      0,
+      10,
+      20,
+      40
+    ]
+  },
+  "nonzero_partial_compensation_count": 528,
+  "weighted_strictly_lower": 528,
+  "max_weighted_compensation_budget_error": 0,
+  "mean_improvement_pp_partial": 0.14677161098795158,
+  "max_improvement_pp": 0.5464225771840576,
+  "max_no_APF_THD_pct": 8.697445624782002,
+  "max_weighted_THD_pct": 8.697445624782002,
+  "note": "At fixed SCR/XR, nominal impedance is held constant between 50 and 60 Hz by adjusting physical L; identical THD is expected."
+}

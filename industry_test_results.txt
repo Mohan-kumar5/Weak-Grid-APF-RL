@@ -1,0 +1,45 @@
+test_duplicate_rejected (test_apf.Benchmark.test_duplicate_rejected) ... ok
+test_grouped_rows (test_apf.Benchmark.test_grouped_rows) ... ok
+test_no_group_leakage (test_apf.Benchmark.test_no_group_leakage) ... ok
+test_pairs (test_apf.Benchmark.test_pairs) ... ok
+test_saved_groups (test_apf.Benchmark.test_saved_groups) ... ok
+test_60_hz (test_apf.Harmonics.test_60_hz) ... ok
+test_known_5_percent (test_apf.Harmonics.test_known_5_percent) ... ok
+test_noncoherent_rejected (test_apf.Harmonics.test_noncoherent_rejected) ... ok
+test_nyquist_rejected (test_apf.Harmonics.test_nyquist_rejected) ... ok
+test_pure_fundamental (test_apf.Harmonics.test_pure_fundamental) ... ok
+test_zero_and_nonfinite (test_apf.Harmonics.test_zero_and_nonfinite) ... ok
+test_direct_metadata (test_audit.AuditTests.test_direct_metadata) ... ok
+test_gate_baseline (test_audit.AuditTests.test_gate_baseline) ... ok
+test_harmonic_sources (test_audit.AuditTests.test_harmonic_sources) ... ok
+test_lookup (test_audit.AuditTests.test_lookup) ... ok
+test_scope_mapping (test_audit.AuditTests.test_scope_mapping) ... ok
+test_duplicate_harmonic (test_demo.DemoTests.test_duplicate_harmonic) ... ok
+test_duplicate_ids (test_demo.DemoTests.test_duplicate_ids) ... ok
+test_examples (test_demo.DemoTests.test_examples) ... ok
+test_no_invalid_budget (test_demo.DemoTests.test_no_invalid_budget) ... ok
+test_budget_and_dominance (test_network.NetworkTests.test_budget_and_dominance) ... ok
+test_frequency_parameterization (test_network.NetworkTests.test_frequency_parameterization) ... ok
+test_full_cancellation (test_network.NetworkTests.test_full_cancellation) ... ok
+test_impedance (test_network.NetworkTests.test_impedance) ... ok
+test_integration (test_network.NetworkTests.test_integration) ... ok
+test_invalid (test_network.NetworkTests.test_invalid) ... ok
+test_kkt (test_network.NetworkTests.test_kkt) ... ok
+test_missing_compensation_order (test_network.NetworkTests.test_missing_compensation_order) ... ok
+test_one_harmonic (test_network.NetworkTests.test_one_harmonic) ... ok
+test_scr_scaling (test_network.NetworkTests.test_scr_scaling) ... ok
+test_zero_budget (test_network.NetworkTests.test_zero_budget) ... ok
+test_duplicate_rejected (test_policy.PolicyTests.test_duplicate_rejected) ... ok
+test_fold_count_and_oracle (test_policy.PolicyTests.test_fold_count_and_oracle) ... ok
+test_outcome_not_used_for_selection (test_policy.PolicyTests.test_outcome_not_used_for_selection) ... ok
+test_penalty (test_policy.PolicyTests.test_penalty) ... ok
+test_length (test_publication.PublicationTests.test_length) ... ok
+test_mismatch (test_publication.PublicationTests.test_mismatch) ... ok
+test_numeric_tolerance (test_publication.PublicationTests.test_numeric_tolerance) ... ok
+test_schema (test_publication.PublicationTests.test_schema) ... ok
+test_fresh_records (test_sim_evidence.SimEvidenceTests.test_fresh_records) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.754s
+
+OK

@@ -1,0 +1,9 @@
+MATLAB release: 2024b
+MATLAB version: 24.2.0.2712019 (R2024b)
+Control System Toolbox | 24.2
+DSP System Toolbox | 24.2
+MATLAB | 24.2
+Signal Processing Toolbox | 24.2
+Simscape | 24.2
+Simscape Electrical | 24.2
+Simulink | 24.2

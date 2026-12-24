@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or reproduce this research software, cite the repository revision and report the evidence."
+title: "Weak-Grid APF RL: Adaptive Harmonic Mitigation Research"
+type: software
+authors:
+  - family-names: "S"
+    given-names: "Mohankumar"
+repository-code: "https://github.com/Mohan-kumar5/Weak-Grid-APF-RL"
+license: MIT
+abstract: "Research software for offline harmonic analysis, weak-grid APF simulation replication and constrained harmonic-network screening. No hardware or compliance certification."
+keywords:
+  - active power filter
+  - weak grid
+  - power quality
+  - harmonic analysis
+  - offline learning
+  - reproducibility
+

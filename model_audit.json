@@ -1,0 +1,334 @@
+{
+  "evidence": "Static ZIP/XML metadata only; parameter values are not a dynamic validation.",
+  "models": [
+    {
+      "file": "model_stage1.slx",
+      "sha256": "9408284bf20cc149b46cebada2540b2d86b24a04ceb01d9216ad402171a52287",
+      "saved_release": "R2024b",
+      "top_level_blocks": 43,
+      "source": {
+        "Voltage": "11e3",
+        "Frequency": "50",
+        "SpecifyImpedance": "on",
+        "ShortCircuitLevel": "Ssc",
+        "BaseVoltage": "11e3",
+        "XRratio": "5"
+      },
+      "transformer": {
+        "NominalPower": "[ 2e6 , 50 ]",
+        "Winding1": "[ 11e3 , 0.002 , 0.08 ]",
+        "Winding2": "[ 0.4e3 , 0.002 , 0.08 ]",
+        "UNITS": "pu"
+      },
+      "line": {
+        "Length": "100",
+        "Frequency": "50",
+        "Resistance": "[0.01273 0.3864]",
+        "Inductance": "[0.9337e-3  4.1264e-3]",
+        "Capacitance": "[12.74e-9 7.751e-9]"
+      },
+      "powergui": {
+        "SimulationMode": "Discrete",
+        "SampleTime": "5e-6",
+        "frequency": "60",
+        "frequencyindice": "50",
+        "SolverType": "Tustin/Backward Euler (TBE)"
+      },
+      "pwm": {
+        "Fc": "10000",
+        "Freq": "60",
+        "Ts": "5e-6",
+        "ModulatingSignals": "off"
+      },
+      "dc_capacitors": [
+        {
+          "Capacitance": "5e-3",
+          "InitialVoltage": "800"
+        }
+      ],
+      "controllers": [
+        {
+          "name": "Discrete PID Controller",
+          "P": "Kp_i",
+          "I": "Ki_i",
+          "SampleTime": "5e-6",
+          "UpperSaturationLimit": "inf",
+          "LowerSaturationLimit": "-inf",
+          "AntiWindupMode": "clamping"
+        },
+        {
+          "name": "Discrete PID Controller1",
+          "P": "Kp_dc",
+          "I": "Ki_dc",
+          "SampleTime": "5e-6",
+          "UpperSaturationLimit": "20",
+          "LowerSaturationLimit": "-20",
+          "AntiWindupMode": "clamping"
+        }
+      ],
+      "harmonic_expressions": {
+        "Ih_a": "wind*(28*sin(5*314.16*u)+19*sin(7*314.16*u)+12*sin(11*314.16*u)+10*sin(13*314.16*u))",
+        "Ih_b": "wind*(28*sin(5*(314.16*u-2.0944))+19*sin(7*(314.16*u-2.0944))+12*sin(11*(314.16*u-2.0944))+10*sin(13*(314.16*u-2.0944)))",
+        "Ih_c": "wind*(28*sin(5*(314.16*u+2.0944))+19*sin(7*(314.16*u+2.0944))+12*sin(11*(314.16*u+2.0944))+10*sin(13*(314.16*u+2.0944)))"
+      },
+      "scope_edges": [
+        {
+          "source": "Three-Phase V-I Measurement",
+          "source_port": "out:1",
+          "target": "Scope1"
+        },
+        {
+          "source": "Voltage Measurement",
+          "source_port": "out:1",
+          "target": "Scope4"
+        }
+      ],
+      "lut": [],
+      "bridge_gate_connected": true,
+      "bridge_electrically_connected": true,
+      "warnings": [
+        "Harmonic injection uses prescribed sine expressions; no explicit electromechanical turbine model demonstrated.",
+        "At least one PI controller has unbounded output limits; use verified constraints before deployment."
+      ]
+    },
+    {
+      "file": "model_lut2.slx",
+      "sha256": "21b21790e26a10af228c6b5a6bfed24e62c4ab5c628ef0ef656f2cf0c139b4d1",
+      "saved_release": "R2024b",
+      "top_level_blocks": 49,
+      "source": {
+        "Voltage": "11e3",
+        "Frequency": "50",
+        "SpecifyImpedance": "on",
+        "ShortCircuitLevel": "Ssc",
+        "BaseVoltage": "11e3",
+        "XRratio": "5"
+      },
+      "transformer": {
+        "NominalPower": "[ 2e6 , 50 ]",
+        "Winding1": "[ 11e3 , 0.002 , 0.08 ]",
+        "Winding2": "[ 0.4e3 , 0.002 , 0.08 ]",
+        "UNITS": "pu"
+      },
+      "line": {
+        "Length": "100",
+        "Frequency": "50",
+        "Resistance": "[0.01273 0.3864]",
+        "Inductance": "[0.9337e-3  4.1264e-3]",
+        "Capacitance": "[12.74e-9 7.751e-9]"
+      },
+      "powergui": {
+        "SimulationMode": "Discrete",
+        "SampleTime": "5e-6",
+        "frequency": "60",
+        "frequencyindice": "50",
+        "SolverType": "Tustin/Backward Euler (TBE)"
+      },
+      "pwm": {
+        "Fc": "10000",
+        "Freq": "60",
+        "Ts": "5e-6",
+        "ModulatingSignals": "off"
+      },
+      "dc_capacitors": [
+        {
+          "Capacitance": "5e-3",
+          "InitialVoltage": "800"
+        }
+      ],
+      "controllers": [
+        {
+          "name": "Discrete PID Controlle.r",
+          "P": "Kp_i",
+          "I": "Ki_i",
+          "SampleTime": "5e-6",
+          "UpperSaturationLimit": "inf",
+          "LowerSaturationLimit": "-inf",
+          "AntiWindupMode": "clamping"
+        },
+        {
+          "name": "Discrete PID Controller1.",
+          "P": "Kp_dc",
+          "I": "Ki_dc",
+          "SampleTime": "5e-6",
+          "UpperSaturationLimit": "20",
+          "LowerSaturationLimit": "-20",
+          "AntiWindupMode": "clamping"
+        }
+      ],
+      "harmonic_expressions": {
+        "Ih_a": "wind*(28*sin(5*314.16*u)+19*sin(7*314.16*u)+12*sin(11*314.16*u)+10*sin(13*314.16*u))",
+        "Ih_b": "wind*(28*sin(5*(314.16*u-2.0944))+19*sin(7*(314.16*u-2.0944))+12*sin(11*(314.16*u-2.0944))+10*sin(13*(314.16*u-2.0944)))",
+        "Ih_c": "wind*(28*sin(5*(314.16*u+2.0944))+19*sin(7*(314.16*u+2.0944))+12*sin(11*(314.16*u+2.0944))+10*sin(13*(314.16*u+2.0944)))"
+      },
+      "scope_edges": [
+        {
+          "source": "Three-Phase V-I Measurement.",
+          "source_port": "out:1",
+          "target": "Scope1"
+        },
+        {
+          "source": "Voltage Measurement.",
+          "source_port": "out:1",
+          "target": "Scope4"
+        }
+      ],
+      "lut": [
+        {
+          "name": "LUT_Ki_dc",
+          "BreakpointsForDimension1": "wind_bp",
+          "BreakpointsForDimension2": "scr_bp",
+          "Table": "Ki_dc_tab",
+          "ExtrapMethod": "Clip"
+        },
+        {
+          "name": "LUT_Ki_i",
+          "BreakpointsForDimension1": "wind_bp",
+          "BreakpointsForDimension2": "scr_bp",
+          "Table": "Ki_i_tab",
+          "ExtrapMethod": "Clip"
+        },
+        {
+          "name": "LUT_Kp_dc",
+          "BreakpointsForDimension1": "wind_bp",
+          "BreakpointsForDimension2": "scr_bp",
+          "Table": "Kp_dc_tab",
+          "ExtrapMethod": "Clip"
+        },
+        {
+          "name": "LUT_Kp_i.",
+          "BreakpointsForDimension1": "wind_bp",
+          "BreakpointsForDimension2": "scr_bp",
+          "Table": "Kp_i_tab",
+          "ExtrapMethod": "Clip"
+        }
+      ],
+      "bridge_gate_connected": true,
+      "bridge_electrically_connected": true,
+      "warnings": [
+        "Harmonic injection uses prescribed sine expressions; no explicit electromechanical turbine model demonstrated.",
+        "At least one PI controller has unbounded output limits; use verified constraints before deployment."
+      ]
+    },
+    {
+      "file": "model_noapf.slx",
+      "sha256": "ab89f0f6a2b20affc57a9e655ed78c4151ba1faa3c9f61ad7f464d5a85893072",
+      "saved_release": "R2024b",
+      "top_level_blocks": 49,
+      "source": {
+        "Voltage": "11e3",
+        "Frequency": "50",
+        "SpecifyImpedance": "on",
+        "ShortCircuitLevel": "Ssc",
+        "BaseVoltage": "11e3",
+        "XRratio": "5"
+      },
+      "transformer": {
+        "NominalPower": "[ 2e6 , 50 ]",
+        "Winding1": "[ 11e3 , 0.002 , 0.08 ]",
+        "Winding2": "[ 0.4e3 , 0.002 , 0.08 ]",
+        "UNITS": "pu"
+      },
+      "line": {
+        "Length": "100",
+        "Frequency": "50",
+        "Resistance": "[0.01273 0.3864]",
+        "Inductance": "[0.9337e-3  4.1264e-3]",
+        "Capacitance": "[12.74e-9 7.751e-9]"
+      },
+      "powergui": {
+        "SimulationMode": "Discrete",
+        "SampleTime": "5e-6",
+        "frequency": "60",
+        "frequencyindice": "50",
+        "SolverType": "Tustin/Backward Euler (TBE)"
+      },
+      "pwm": {
+        "Fc": "10000",
+        "Freq": "60",
+        "Ts": "5e-6",
+        "ModulatingSignals": "off"
+      },
+      "dc_capacitors": [
+        {
+          "Capacitance": "5e-3",
+          "InitialVoltage": "800"
+        }
+      ],
+      "controllers": [
+        {
+          "name": "Discrete PID Controller",
+          "P": "Kp_i",
+          "I": "Ki_i",
+          "SampleTime": "5e-6",
+          "UpperSaturationLimit": "inf",
+          "LowerSaturationLimit": "-inf",
+          "AntiWindupMode": "clamping"
+        },
+        {
+          "name": "Discrete PID Controller1",
+          "P": "Kp_dc",
+          "I": "Ki_dc",
+          "SampleTime": "5e-6",
+          "UpperSaturationLimit": "20",
+          "LowerSaturationLimit": "-20",
+          "AntiWindupMode": "clamping"
+        }
+      ],
+      "harmonic_expressions": {
+        "Ih_a": "wind*(28*sin(5*314.16*u)+19*sin(7*314.16*u)+12*sin(11*314.16*u)+10*sin(13*314.16*u))",
+        "Ih_b": "wind*(28*sin(5*(314.16*u-2.0944))+19*sin(7*(314.16*u-2.0944))+12*sin(11*(314.16*u-2.0944))+10*sin(13*(314.16*u-2.0944)))",
+        "Ih_c": "wind*(28*sin(5*(314.16*u+2.0944))+19*sin(7*(314.16*u+2.0944))+12*sin(11*(314.16*u+2.0944))+10*sin(13*(314.16*u+2.0944)))"
+      },
+      "scope_edges": [
+        {
+          "source": "Three-Phase V-I Measurement",
+          "source_port": "out:1",
+          "target": "Scope1"
+        },
+        {
+          "source": "Voltage Measurement",
+          "source_port": "out:1",
+          "target": "Scope4"
+        }
+      ],
+      "lut": [
+        {
+          "name": "LUT_Ki_dc",
+          "BreakpointsForDimension1": "wind_bp",
+          "BreakpointsForDimension2": "scr_bp",
+          "Table": "Ki_dc_tab",
+          "ExtrapMethod": "Clip"
+        },
+        {
+          "name": "LUT_Ki_i",
+          "BreakpointsForDimension1": "wind_bp",
+          "BreakpointsForDimension2": "scr_bp",
+          "Table": "Ki_i_tab",
+          "ExtrapMethod": "Clip"
+        },
+        {
+          "name": "LUT_Kp_dc",
+          "BreakpointsForDimension1": "wind_bp",
+          "BreakpointsForDimension2": "scr_bp",
+          "Table": "Kp_dc_tab",
+          "ExtrapMethod": "Clip"
+        },
+        {
+          "name": "LUT_Kp_i.",
+          "BreakpointsForDimension1": "wind_bp",
+          "BreakpointsForDimension2": "scr_bp",
+          "Table": "Kp_i_tab",
+          "ExtrapMethod": "Clip"
+        }
+      ],
+      "bridge_gate_connected": false,
+      "bridge_electrically_connected": true,
+      "warnings": [
+        "Harmonic injection uses prescribed sine expressions; no explicit electromechanical turbine model demonstrated.",
+        "Gate command disconnected while bridge electrical connections remain; validate passive conduction and baseline fairness.",
+        "At least one PI controller has unbounded output limits; use verified constraints before deployment."
+      ]
+    }
+  ]
+}

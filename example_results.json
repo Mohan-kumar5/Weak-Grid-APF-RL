@@ -1,0 +1,59 @@
+[
+  {
+    "case_id": "synthetic_wind_proxy_50Hz",
+    "evidence": "Synthetic R-L phasor estimate; no EMT or controller settings",
+    "source_R_ohm": 0.007844645405527362,
+    "source_L_H": 0.00012485140930928055,
+    "load_harmonic_current_A_rms": 26.353367906208874,
+    "no_compensation": {
+      "PCC_THD_pct": 3.2150912177512994,
+      "compensation_current_A_rms": 0.0
+    },
+    "proportional": {
+      "PCC_THD_pct": 1.9950986804810174,
+      "compensation_current_A_rms": 10.0
+    },
+    "weighted": {
+      "PCC_THD_pct": 1.7933325825066366,
+      "compensation_current_A_rms": 10.0
+    }
+  },
+  {
+    "case_id": "synthetic_industrial_load_50Hz",
+    "evidence": "Synthetic R-L phasor estimate; no EMT or controller settings",
+    "source_R_ohm": 0.03577708763999663,
+    "source_L_H": 0.00022776401389349663,
+    "load_harmonic_current_A_rms": 18.708286933869708,
+    "no_compensation": {
+      "PCC_THD_pct": 3.6182868874648393,
+      "compensation_current_A_rms": 0.0
+    },
+    "proportional": {
+      "PCC_THD_pct": 1.297420054330535,
+      "compensation_current_A_rms": 11.999999999999998
+    },
+    "weighted": {
+      "PCC_THD_pct": 1.1940330496028642,
+      "compensation_current_A_rms": 12.0
+    }
+  },
+  {
+    "case_id": "synthetic_converter_lab_60Hz",
+    "evidence": "Synthetic R-L phasor estimate; no EMT or controller settings",
+    "source_R_ohm": 0.024835648003720498,
+    "source_L_H": 0.0002635144096454987,
+    "load_harmonic_current_A_rms": 29.49576240750525,
+    "no_compensation": {
+      "PCC_THD_pct": 6.567410448571035,
+      "compensation_current_A_rms": 0.0
+    },
+    "proportional": {
+      "PCC_THD_pct": 3.0049133777918398,
+      "compensation_current_A_rms": 16.0
+    },
+    "weighted": {
+      "PCC_THD_pct": 2.722667162972818,
+      "compensation_current_A_rms": 16.0
+    }
+  }
+]

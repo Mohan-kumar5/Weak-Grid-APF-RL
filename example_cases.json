@@ -1,0 +1,91 @@
+[
+  {
+    "case_id": "synthetic_wind_proxy_50Hz",
+    "grid": {
+      "vll_rms": 400,
+      "base_va": 2000000,
+      "scr": 2,
+      "xr": 5,
+      "frequency": 50
+    },
+    "harmonics": [
+      {
+        "order": 5,
+        "amps_rms": 19.79898987322333,
+        "phase_deg": 0
+      },
+      {
+        "order": 7,
+        "amps_rms": 13.435028842544401,
+        "phase_deg": 0
+      },
+      {
+        "order": 11,
+        "amps_rms": 8.48528137423857,
+        "phase_deg": 0
+      },
+      {
+        "order": 13,
+        "amps_rms": 7.071067811865475,
+        "phase_deg": 0
+      }
+    ],
+    "budget_A_rms": 10
+  },
+  {
+    "case_id": "synthetic_industrial_load_50Hz",
+    "grid": {
+      "vll_rms": 400,
+      "base_va": 500000,
+      "scr": 4,
+      "xr": 2,
+      "frequency": 50
+    },
+    "harmonics": [
+      {
+        "order": 5,
+        "amps_rms": 15,
+        "phase_deg": 12
+      },
+      {
+        "order": 7,
+        "amps_rms": 10,
+        "phase_deg": -23
+      },
+      {
+        "order": 11,
+        "amps_rms": 5,
+        "phase_deg": 60
+      }
+    ],
+    "budget_A_rms": 12
+  },
+  {
+    "case_id": "synthetic_converter_lab_60Hz",
+    "grid": {
+      "vll_rms": 480,
+      "base_va": 750000,
+      "scr": 3,
+      "xr": 4,
+      "frequency": 60
+    },
+    "harmonics": [
+      {
+        "order": 5,
+        "amps_rms": 25,
+        "phase_deg": 70
+      },
+      {
+        "order": 7,
+        "amps_rms": 14,
+        "phase_deg": -52
+      },
+      {
+        "order": 13,
+        "amps_rms": 7,
+        "phase_deg": 20
+      }
+    ],
+    "budget_A_rms": 16
+  }
+]

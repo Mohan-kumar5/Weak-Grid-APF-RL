@@ -1,0 +1,11 @@
+PASS benchmark_summary.json
+PASS paired_benchmark.csv
+PASS grouped_cv_predictions.csv
+PASS network_summary.json
+PASS synthetic_network_cases.csv
+PASS policy_summary.json
+PASS policy_folds.csv
+PASS model_audit.json
+PASS example_results.json
+PASS fresh_sim_summary.json
+Reproduced 10 published evidence files. MATLAB simulations intentionally not rerun here; saved simulation records are verified.

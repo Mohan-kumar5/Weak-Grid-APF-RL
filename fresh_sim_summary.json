@@ -1,0 +1,49 @@
+{
+  "evidence": "Fresh MATLAB R2024b simulation records, verified offline from saved CSVs",
+  "direct": {
+    "cases": 32,
+    "match_screen": 32,
+    "max_abs_THD_delta_percentage_points": 1.216027278871934e-12,
+    "max_abs_DC_mean_delta_V": 0.0,
+    "max_abs_DC_std_delta_V": 0.0
+  },
+  "lut_gate_off": {
+    "scenarios": 15,
+    "simulations": 30,
+    "max_LUT_phaseA_delta_pp": 1.0900169655769787e-12,
+    "mean_phaseA_THD_pct": {
+      "LUT_APF": 2.807470069836616,
+      "GATE_OFF_BRIDGE_CONNECTED": 14.955757176882694
+    },
+    "LUT_lower_phaseA_than_gate_off": 15,
+    "note": "Gate-off bridge remains electrically connected; not a fully isolated APF baseline."
+  },
+  "prospective": {
+    "scenarios": 8,
+    "simulations": 24,
+    "mean_worst_phase_THD_pct": {
+      "DEFAULT_PI": 6.971998667353188,
+      "HIGH_KP_PI": 2.2180369112900244,
+      "INTERPOLATED_RL_TABLE": 2.129934910333951
+    },
+    "worst_phase_THD_pct": {
+      "DEFAULT_PI": 11.3765496164443,
+      "HIGH_KP_PI": 4.73845298638082,
+      "INTERPOLATED_RL_TABLE": 4.56089045158817
+    },
+    "RL_table_lower_worst_phase_than_highKp": 5,
+    "RL_table_lower_worst_phase_than_default": 8,
+    "note": "New combinations in existing harmonic-proxy plant; no claims of hardware or training holdout verification."
+  },
+  "evidence_sha256": {
+    "verify_results.csv": "d32f59f8346185bbfab2b115dff8b95cf76fe3e0b0e228fd6bada4de217c2a69",
+    "fresh_verification.csv": "d1e7393fe89bcced4777d0c8be5bd62203e77aa66c802c5ec4dc24c3ed4d1985",
+    "model_stage1.slx": "9408284bf20cc149b46cebada2540b2d86b24a04ceb01d9216ad402171a52287",
+    "lut_results.csv": "2d840b0b3de030e7c66b5c4521c0e1420f0378028cf46f912cd3970b0168ea2e",
+    "model_lut2.slx": "21b21790e26a10af228c6b5a6bfed24e62c4ab5c628ef0ef656f2cf0c139b4d1",
+    "model_noapf.slx": "ab89f0f6a2b20affc57a9e655ed78c4151ba1faa3c9f61ad7f464d5a85893072",
+    "fresh_lut_gateoff.csv": "36d77b92d091453ddd10654181addc3fa0100d8e6ffedfa7fb0fe1bd4e81dcbc",
+    "prospective_scenarios.csv": "bf18847159f204a654c48af05004424802f30e7b00334b7d71bc1da8eae3039e",
+    "prospective_results.csv": "ef5a7bf071c23e7b4934ffd75d2ebe99b934c95a3ac30e836a7131901471676d"
+  }
+}

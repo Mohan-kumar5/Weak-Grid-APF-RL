@@ -1,0 +1,2 @@
+MATLAB 24.2.0.2712019 (R2024b)
+Max direct gain CSV vs MAT node delta: 0.000497530937194
