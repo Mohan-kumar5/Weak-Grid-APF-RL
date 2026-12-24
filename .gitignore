@@ -1,0 +1,8 @@
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.bak
+*.tmp
+.env
+.env.*
