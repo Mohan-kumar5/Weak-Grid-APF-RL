@@ -1,0 +1,6 @@
+RL_all: n=15, mean THD=2.809%, minimum=0.490%, maximum=7.076%, above 5%=2
+RL_holdout: n=2, mean THD=3.051%, minimum=1.733%, maximum=4.368%, above 5%=0
+fixed_highKp: n=15, mean THD=2.857%, minimum=0.553%, maximum=7.137%, above 5%=3
+Paired RL_all vs fixed_highKp: 15 scenarios; lower THD in 10, equal in 0, higher in 5.
+PASS: saved CSV row structure, finite THD values, unique keys per set and paired comparison.
+Saved simulation analysis only. Not a new simulation, RL training result or grid-code compliance assessment.

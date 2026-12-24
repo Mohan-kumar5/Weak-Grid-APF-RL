@@ -24,3 +24,12 @@ Academic simulation work in progress. Reproduction and further validation remain
 ## License
 Original project material is provided under MIT. MATLAB, Simulink and referenced MathWorks libraries are separate third-party products; their licenses still apply. No third-party software license is granted by this repository.
 
+
+## Independent saved-data analysis
+
+Run python analyze_saved_results.py with Python 3 from the repository root.
+It reads verify_results.csv without MATLAB, checks finite values and unique
+scenarios, then compares matched RL and fixed-gain cases and reports the
+exploratory 5% THD threshold without assuming compliance. See
+saved_results_analysis.txt for the actual output. This analyzes saved data;
+it does not run Simulink or train an RL policy.
